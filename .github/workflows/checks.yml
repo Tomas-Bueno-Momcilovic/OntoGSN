@@ -14,9 +14,9 @@ jobs:
   consistency:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
           cache: pip
@@ -30,7 +30,7 @@ jobs:
       # runs the script of the front page in Pyodide under Node, and it compares each file
       # with the file that Python makes. The check does not gate, and the two steps do not
       # stop the job: without them the check prints SKIPPED.
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         continue-on-error: true
         with:
           node-version: '22'
